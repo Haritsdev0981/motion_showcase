@@ -1,11 +1,13 @@
 import '../models/profile_model.dart';
 import '../models/project_model.dart';
 
-const profile = ProfileModel(
+const ProfileModel profile = ProfileModel(
   name: 'Harits',
+  nim: '607012500069',
   role: 'Front-End Developer & UI/UX',
-  bio: 'Passionate about design and technology.',
-  imagePath: 'assets/images/profile.png',
+  bio: 'I enjoy turning ideas into thoughtful designs '
+      'and meaningful digital experiences.',
+  imagePath: 'assets/images/profile.jpg',
 );
 
 const List<ProjectModel> projects = [
@@ -20,7 +22,7 @@ const List<ProjectModel> projects = [
     title: 'JagoCV',
     category: 'Front-End Development',
     description: 'AI resume builder that helps job seekers create ATS-friendly CVs',
-    progress: 100,
+    progress: 80,
     iconKey: 'cv',
   ),
   ProjectModel(
@@ -32,14 +34,55 @@ const List<ProjectModel> projects = [
 ];
 
 const Map<String, String> labels = {
-  'appTitle': 'MyPortfolio.',
+  'appTitle': 'harits.',
+  'greeting': "HELLO, I'M",
   'projects': 'Projects',
   'completed': 'Completed',
   'progress': 'Progress',
   'inProgress': 'In Progress',
-  'sectionTitle': 'Selected Projects',
-  'detail': 'Detail',
-  'contact': 'Contact Me',
-  'emptyBio': 'No biography available',
-  'emptyDescription': 'No description available',
+  'sectionTitle': 'Selected works.',
+  'sectionSubtitle':
+      "A little bit of what I've been working on.",
+  'contact': "Let's work together",
+  'footer': 'Designed & developed by Harits.',
+  'detail': 'View project',
+  'emptyBio': 'No biography available.',
+  'emptyDescription': 'No description available.',
 };
+
+int countCompleted(List<ProjectModel> items) {
+  int total = 0;
+
+  for (var item in items) {
+    if (item.progress >= 100) {
+      total++;
+    }
+  }
+
+  return total;
+}
+
+double calculateProgress(List<ProjectModel> items) {
+  if (items.isEmpty) {
+    return 0;
+  }
+
+  int total = 0;
+
+  for (var item in items) {
+    total += item.progress;
+  }
+
+  return total / items.length;
+}
+
+String formatProgress(double value) =>
+    '${value.round()}%';
+
+String getStatus(ProjectModel item) {
+  if (item.progress >= 100) {
+    return labels['completed']!;
+  } else {
+    return labels['inProgress']!;
+  }
+}
