@@ -1,47 +1,19 @@
 
-import '../models/project_model.dart';
-import '../data/portfolio_data.dart';
+import 'package:flutter/material.dart';
 
-int countProjects(List<ProjectModel> items) {
-  return items.length;
-}
+class AppColors {
+  static const Color background = Color(0xFFFAF8F3);
+  static const Color lavender = Color(0xFFE6DDFB);
+  static const Color sage = Color(0xFFDDEBD5);
+  static const Color peach = Color(0xFFF5E4C6);
 
-int countCompleted(List<ProjectModel> items) {
-  int total = 0;
+  static const Color dark = Color(0xFF29203B);
+  static const Color secondary = Color(0xFF77717D);
+  static const Color purple = Color(0xFF6543B5);
 
-  for (var item in items) {
-    if (item.progress >= 100) {
-      total++;
-    }
-  }
+  static const Color green = Color(0xFF487640);
+  static const Color orange = Color(0xFF9C6824);
 
-  return total;
-}
-
-double calculateProgress(List<ProjectModel> items) {
-  if (items.isEmpty) {
-    return 0;
-  }
-
-  int total = 0;
-
-  for (var item in items) {
-    total += item.progress;
-  }
-
-  return total / items.length;
-}
-
-String formatProgress(double value) =>
-    '${value.round()}%';
-
-String formatNumber(int value) =>
-    value.toString().padLeft(2, '0');
-
-String getProjectStatus(ProjectModel project) {
-  if (project.progress >= 100) {
-    return labels['completed']!;
-  } else {
-    return labels['inProgress']!;
-  }
+  static const Color white = Color(0xFFFFFFFF);
+  static const Color border = Color(0xFFEBE6E0);
 }

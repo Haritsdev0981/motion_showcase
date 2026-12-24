@@ -7,7 +7,7 @@ const ProfileModel profile = ProfileModel(
   role: 'Front-End Developer & UI/UX',
   bio: 'I enjoy turning ideas into thoughtful designs '
       'and meaningful digital experiences.',
-  imagePath: 'assets/images/profile.jpg',
+  imagePath: 'assets/images/profile.png',
 );
 
 const List<ProjectModel> projects = [
