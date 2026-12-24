@@ -1,17 +1,22 @@
-# motion_showcase
+# Harits Portfolio
 
-A new Flutter project.
+## Identitas
 
-## Getting Started
+- **Nama:** Harits
+- **NIM:** 607012500069
 
-This project is a starting point for a Flutter application.
+## Tema
 
-A few resources to get you started if this is your first Flutter project:
+Profil & Portofolio Diri
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Deskripsi Aplikasi
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Harits Portfolio merupakan aplikasi portofolio pribadi berbasis Flutter dan Dart yang menampilkan informasi profil, statistik proyek, serta daftar proyek yang pernah dikerjakan, yaitu JagoAcademy, JagoCV, dan Notes App.
+
+Aplikasi ini mengusung desain kreatif dan minimalis dengan warna pastel serta menggunakan model data Dart sebagai sumber data yang ditampilkan pada antarmuka.
+
+## Screenshot Aplikasi
+
+<p align="center">
+  <img src="assets/images/ss.png" width="300" alt="Harits Portfolio">
+</p>
